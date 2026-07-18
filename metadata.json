@@ -1,0 +1,6 @@
+{
+  "name": "Bicycle App",
+  "description": "A comprehensive full-stack bicycle commerce, rental, and inventory management application with client dashboard, staff portal, and Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
